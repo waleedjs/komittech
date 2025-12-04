@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+    --color-bg-black: black;
+    --color-primary: #17181F;
+    --color-primary-light: #17171A;
+    --color-dark-black: #0D0D0E;
+    --color-secondary: #E8E8E9;
+    --color-accent: #F0F9D1;
+    --color-neutral: #9E8CF2;
+    --color-neutral-dark: #121216;
+    --color-black: #0B0C10;
+    --color-full-black: #1F1F20;
+    --color-grey: #38383C;
+    --color-dark: #121212;
+    --color-purple: #23222E;
+    --color-light-purple: #2d2c38;
+    --color-light-gray: #c6c6c6;
+    --color-h-650: 650px;
+    --text-size-13: 13px;
+    --text-6: 65px;
+    --font-18: 18px;
+
+
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Space Grotesk", sans-serif;
+}
+
+p {
+    font-family: "Outfit", sans-serif;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+    width: 36px !important;
+    height: 36px !important;
+    margin-top: -18px !important;
+    border-radius: 50% !important;
+    color: white !important;
+    background-color: var(--color-neutral) !important;
+    font-weight: bold !important;
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after {
+    font-size: 16px !important;
+}
+
+@keyframes scrollDown {
+    0% {
+        transform: translateY(0);
+    }
+
+    100% {
+        transform: translateY(-400px);
+    }
+}
+
+.animate-scroll-down {
+    animation: scrollDown 5s linear infinite;
+
+}
+
+/* Swiper pagination */
+.swiper-pagination-bullet {
+    background: #234849 !important;
+    border: 1px solid var(--color-neutral) !important;
+
+}
+
+.swiper-pagination-bullet-active {
+    background: var(--color-neutral) !important;
+    width: 30px !important;
+    border-radius: 50px !important;
+}
